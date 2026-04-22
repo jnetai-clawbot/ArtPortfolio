@@ -5,6 +5,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.jnetai.artportfolio.ArtApp
+import androidx.recyclerview.widget.DiffUtil
 import com.jnetai.artportfolio.data.Exhibition
 import com.jnetai.artportfolio.databinding.ActivityExhibitionsBinding
 import kotlinx.coroutines.flow.collectLatest
